@@ -150,5 +150,13 @@
     },
     "keywords": [],
     "author": "",
-    "license": "ISC"
+    "license": "ISC",
+    "repository": {
+        "type": "git",
+        "url": "git+ssh://git@github.com/diana-aji/my-ci-project.git"
+    },
+    "bugs": {
+        "url": "https://github.com/diana-aji/my-ci-project/issues"
+    },
+    "homepage": "https://github.com/diana-aji/my-ci-project#readme"
 }
